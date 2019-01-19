@@ -5,8 +5,7 @@ ecs-email-alerting is a PYTHON based tool designed to allow users to monitor ale
 
 It utilizes ECS's REST based API's to gather alert information from one or more ECS clusters and stores the extracted alerts in a local SQLLite database to ensure that alerts are properly tracked and not processed more than is needed.   ecs-email-alerting will process newly extracted alerts and sends them to a configured email address for alerting purposes.  The tool supports both SMTP and SendGrid as email delivery options.
 
-ecs-email-alerting will 
-ecs-pulse is intended to be a complete solution but is intended to get users up and running quickly to create their own data collection and monitoring system for ECS.
+ecs-email-alerting will is intended to get users up and running quickly to monitor alerts and email them to support personnel.
 
 ***
 # Introduction
