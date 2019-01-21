@@ -59,6 +59,14 @@ Note: There a few command line arguments that you can pass.  For a list of them 
 
 `python ecs-email-alert.py --help`
 
+## Examples
+`python ecs-email-alert.py -e`   // Get a list of all alerts in the extracted alerts database
+`python ecs-email-alert.py -s`   // Get a list of all alerts in the extracted alerts database that have been emailed
+`python ecs-email-alert.py -u`   // Get a list of all alerts in the extracted alerts database that have NOT been emailed
+`python ecs-email-alert.py -c`   // Clear the extracted alerts database table (This will delete all rows)
+
+`nohup python ecs-email-alert.py &`   // Submit the ecs-email-alert.py to run in the background
+
 ### Configuration Details
 See the following for configuration details: 
 
