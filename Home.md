@@ -27,21 +27,17 @@ This guide shows you how to:
 * SendGrid- 5.6.0
  
 
-# ecs-pulse Setup and Configuration
-Now that you have your InfluxDB and Grafana servers up and running lets install and configure ecs-pulse.  
+# ecs-email-alerting Setup and Configuration
+Lets install and configure ecs-email-alerting.  
 
 Pre-requisites
 1. Python 3.7
 1. Python modules:
 - sendgrid
-- smtp
-- sqllite
-- logging
-
 
 ## Steps
-1. Ensure Python and required modules are installed via pip ono the deployment machine
-1. Clone this project to the machine that it will run on.  
+1. Ensure Python and required modules are installed via pip on the deployment machine
+1. Clone this project to the machine that it will run on.  The following directories are created:
 
 - configuration
 - ecsdatacollection
